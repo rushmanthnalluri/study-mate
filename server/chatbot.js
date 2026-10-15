@@ -148,6 +148,8 @@ Answer clearly and accurately. Use equations and step-by-step logic when appropr
       console.warn('AI chatbot call failed, using offline engine:', err.message);
     }
   }
+  return generateOfflineTutorReply(message, department, subject);
+}
 
 function extractSuggestions(_message, subject, department) {
   return [
